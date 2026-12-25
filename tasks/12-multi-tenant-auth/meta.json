@@ -1,0 +1,12 @@
+{
+  "id": "12-multi-tenant-auth",
+  "number": 12,
+  "title": "多租户认证、授权与数据隔离",
+  "difficulty": "medium",
+  "weight": 2,
+  "timeoutMinutes": 45,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

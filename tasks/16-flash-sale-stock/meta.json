@@ -1,0 +1,13 @@
+{
+  "id": "16-flash-sale-stock",
+  "number": 16,
+  "title": "高并发库存扣减与超卖防护",
+  "difficulty": "hard",
+  "weight": 4,
+  "timeoutMinutes": 90,
+  "scaleProfiles": [
+    "smoke",
+    "full"
+  ],
+  "tags": []
+}

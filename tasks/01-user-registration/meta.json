@@ -1,0 +1,12 @@
+{
+  "id": "01-user-registration",
+  "number": 1,
+  "title": "用户注册校验与统一错误响应",
+  "difficulty": "easy",
+  "weight": 1,
+  "timeoutMinutes": 20,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

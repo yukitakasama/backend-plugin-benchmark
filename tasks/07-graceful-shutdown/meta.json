@@ -1,0 +1,12 @@
+{
+  "id": "07-graceful-shutdown",
+  "number": 7,
+  "title": "服务优雅关闭",
+  "difficulty": "easy",
+  "weight": 1,
+  "timeoutMinutes": 20,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

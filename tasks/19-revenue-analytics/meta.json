@@ -1,0 +1,13 @@
+{
+  "id": "19-revenue-analytics",
+  "number": 19,
+  "title": "百万级数据聚合分析与性能预算",
+  "difficulty": "hard",
+  "weight": 4,
+  "timeoutMinutes": 90,
+  "scaleProfiles": [
+    "smoke",
+    "full"
+  ],
+  "tags": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "20-async-refactor",
+  "number": 20,
+  "title": "大型后端服务异步化与上下文隔离重构",
+  "difficulty": "hard",
+  "weight": 4,
+  "timeoutMinutes": 90,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

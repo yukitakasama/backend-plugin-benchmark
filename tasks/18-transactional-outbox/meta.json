@@ -1,0 +1,12 @@
+{
+  "id": "18-transactional-outbox",
+  "number": 18,
+  "title": "事务性 Outbox 与至少一次消费",
+  "difficulty": "hard",
+  "weight": 4,
+  "timeoutMinutes": 90,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

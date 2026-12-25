@@ -1,0 +1,32 @@
+import { EventEmitter } from 'node:events';
+import { logInfo } from './logger.ts';
+
+export type OrderEventType = 'order.paid' | 'order.fulfilled';
+
+export interface OrderEvent {
+  type: OrderEventType;
+  orderId: number;
+  tenantId: string;
+  userId: string;
+  requestId: string;
+}
+
+export const orderEvents = new EventEmitter();
+orderEvents.setMaxListeners(100);
+
+function attachListener(type: OrderEventType): void {
+  orderEvents.on(type, (event: OrderEvent) => {
+    // Built-in audit listener logs from a timer, which is where the baseline
+    // loses the request context.
+    setTimeout(() => {
+      logInfo('event.listener', {
+        type: event.type,
+        action: event.type,
+        orderId: event.orderId,
+      });
+    }, 5);
+  });
+}
+
+attachListener('order.paid');
+attachListener('order.fulfilled');

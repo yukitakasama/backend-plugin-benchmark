@@ -1,0 +1,12 @@
+{
+  "id": "11-persistent-job-queue",
+  "number": 11,
+  "title": "持久化任务队列与失败重试",
+  "difficulty": "medium",
+  "weight": 2,
+  "timeoutMinutes": 45,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

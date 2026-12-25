@@ -1,0 +1,12 @@
+{
+  "id": "02-event-cursor-pagination",
+  "number": 2,
+  "title": "事件列表游标分页",
+  "difficulty": "easy",
+  "weight": 1,
+  "timeoutMinutes": 20,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

@@ -1,0 +1,11 @@
+{
+  "name": "bench-task-07",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node src/server.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

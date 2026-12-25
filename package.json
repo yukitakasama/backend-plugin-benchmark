@@ -1,0 +1,24 @@
+{
+  "name": "backend-plugin-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "20 backend coding tasks for measuring coding-agent context/compaction plugins (correctness, cost, runtime).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "stage": "node harness/stage-task.mjs",
+    "test-task": "node harness/run-tests.mjs",
+    "validate": "node harness/validate.mjs",
+    "validate:smoke": "node harness/validate.mjs --all --scale=smoke",
+    "validate:full": "node harness/validate.mjs --all --scale=full",
+    "check:isolation": "node harness/check-isolation.mjs",
+    "typecheck": "node harness/typecheck-all.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

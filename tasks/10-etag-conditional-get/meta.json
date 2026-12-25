@@ -1,0 +1,12 @@
+{
+  "id": "10-etag-conditional-get",
+  "number": 10,
+  "title": "ETag 与条件 GET 缓存",
+  "difficulty": "easy",
+  "weight": 1,
+  "timeoutMinutes": 20,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

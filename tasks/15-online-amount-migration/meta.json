@@ -1,0 +1,12 @@
+{
+  "id": "15-online-amount-migration",
+  "number": 15,
+  "title": "零停机数据迁移与双向兼容",
+  "difficulty": "medium",
+  "weight": 2,
+  "timeoutMinutes": 45,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

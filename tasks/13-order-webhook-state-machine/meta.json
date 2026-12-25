@@ -1,0 +1,12 @@
+{
+  "id": "13-order-webhook-state-machine",
+  "number": 13,
+  "title": "订单状态机与并发支付 Webhook",
+  "difficulty": "medium",
+  "weight": 2,
+  "timeoutMinutes": 45,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

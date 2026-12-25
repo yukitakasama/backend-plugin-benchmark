@@ -1,0 +1,15 @@
+{
+  "name": "bench-task-16",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node src/server.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "sweep:expired": "node src/sweep.ts",
+    "reconcile": "node scripts/reconcile-stock.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

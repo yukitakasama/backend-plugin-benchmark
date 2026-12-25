@@ -1,0 +1,13 @@
+{
+  "id": "17-streaming-csv-import",
+  "number": 17,
+  "title": "流式大文件导入与断点续传",
+  "difficulty": "hard",
+  "weight": 4,
+  "timeoutMinutes": 90,
+  "scaleProfiles": [
+    "smoke",
+    "full"
+  ],
+  "tags": []
+}

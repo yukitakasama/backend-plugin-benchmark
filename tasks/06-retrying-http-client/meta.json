@@ -1,0 +1,12 @@
+{
+  "id": "06-retrying-http-client",
+  "number": 6,
+  "title": "带超时与退避的 HTTP 客户端重试",
+  "difficulty": "easy",
+  "weight": 1,
+  "timeoutMinutes": 20,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

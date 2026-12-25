@@ -1,0 +1,17 @@
+{
+  "name": "bench-task-18",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node src/server.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "outbox:relay": "node src/relay.ts",
+    "outbox:requeue-dead": "node scripts/outbox-requeue-dead.ts",
+    "consumer:notify": "node src/consumer.ts",
+    "consumer:requeue-dead": "node scripts/consumer-requeue-dead.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+.bench-*/
+tasks/*/seed/data/
+tasks/*/seed/var/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log

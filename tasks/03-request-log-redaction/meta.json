@@ -1,0 +1,12 @@
+{
+  "id": "03-request-log-redaction",
+  "number": 3,
+  "title": "请求日志与敏感字段脱敏",
+  "difficulty": "easy",
+  "weight": 1,
+  "timeoutMinutes": 20,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

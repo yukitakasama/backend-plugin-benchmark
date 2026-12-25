@@ -1,0 +1,12 @@
+{
+  "id": "09-search-injection-defense",
+  "number": 9,
+  "title": "动态筛选搜索与 SQL 注入防护",
+  "difficulty": "easy",
+  "weight": 1,
+  "timeoutMinutes": 20,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

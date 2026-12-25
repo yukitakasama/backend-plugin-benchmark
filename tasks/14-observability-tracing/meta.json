@@ -1,0 +1,12 @@
+{
+  "id": "14-observability-tracing",
+  "number": 14,
+  "title": "请求级追踪、结构化日志与指标",
+  "difficulty": "medium",
+  "weight": 2,
+  "timeoutMinutes": 45,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

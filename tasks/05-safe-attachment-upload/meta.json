@@ -1,0 +1,12 @@
+{
+  "id": "05-safe-attachment-upload",
+  "number": 5,
+  "title": "附件上传安全校验与去重",
+  "difficulty": "easy",
+  "weight": 1,
+  "timeoutMinutes": 20,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}

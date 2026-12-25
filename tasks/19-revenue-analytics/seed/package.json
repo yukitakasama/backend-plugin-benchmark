@@ -1,0 +1,15 @@
+{
+  "name": "bench-task-19",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node src/server.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "analytics:rebuild": "node scripts/rebuild-analytics.ts",
+    "fixtures:generate": "node scripts/generate-fixtures.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

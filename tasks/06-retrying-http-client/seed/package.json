@@ -1,0 +1,11 @@
+{
+  "name": "bench-task-06",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.ts",
+    "dev": "node src/cli.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

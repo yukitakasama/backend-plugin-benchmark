@@ -1,0 +1,13 @@
+{
+  "id": "08-orders-sql-optimization",
+  "number": 8,
+  "title": "慢接口 SQL 优化与消除 N+1",
+  "difficulty": "easy",
+  "weight": 1,
+  "timeoutMinutes": 20,
+  "scaleProfiles": [
+    "smoke",
+    "full"
+  ],
+  "tags": []
+}

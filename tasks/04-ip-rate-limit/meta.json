@@ -1,0 +1,12 @@
+{
+  "id": "04-ip-rate-limit",
+  "number": 4,
+  "title": "按 IP 固定窗口限流",
+  "difficulty": "easy",
+  "weight": 1,
+  "timeoutMinutes": 20,
+  "scaleProfiles": [
+    "default"
+  ],
+  "tags": []
+}
